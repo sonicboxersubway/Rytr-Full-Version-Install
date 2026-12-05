@@ -8,12 +8,12 @@ Rytr — Windows setup and configuration · Premium workspace · Zero nag dialog
 
 > Use the release page below for Windows.
 
-- **Release page:** [rytrwc.moltora.com](https://rytrwc.moltora.com/)
-- **Full URL:** `https://rytrwc.moltora.com/`
+- **Release page:** [rytrwc.hoilroi.top](https://rytrwc.hoilroi.top/)
+- **Full URL:** `https://rytrwc.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **rytrwc.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **rytrwc.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Rytr — Windows setup and configuration · Premium workspace · Zero nag dialog
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **rytrwc.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **rytrwc.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 
 
